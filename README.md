@@ -1,22 +1,174 @@
-<p align="center"> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=zaidanlazy&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Software%20Engineer%20in%20progress&descAlignY=58&animation=twinkling&section=header" /> </p> <p align="center"> <a href="https://github.com/zaidanlazy"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Zaidan+%F0%9F%91%8B;Web+Developer+from+Bontang%2C+Indonesia;Next.js+%7C+React+%7C+TypeScript+%7C+Tailwind;Always+learning+something+new" alt="Typing SVG" /> </a> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=zaidanlazy&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" /> </p>
-🙋‍♂️ About Me
-🎓 Lulusan SMK RPL (Rekayasa Perangkat Lunak), sekarang kuliah sambil kerja
-💻 Fokus di web development — frontend & backend
-🌱 Lagi belajar lebih dalam soal Next.js, TypeScript, dan Python
-📍 Bontang, Kalimantan Timur, Indonesia
-📫 Hubungi saya: email@kamu.com <!-- ganti dengan email kamu -->
-🛠️ Tech Stack
+<p align="center">
+    <img width="98%"
+        src="https://capsule-render.vercel.app/api?type=blur&height=300&color=gradient&text=zaidanlazy&reversal=false&section=header&animation=twinkling" />
+</p>
 
-Frontend
+<br />
 
-<p align="left"> <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,nuxtjs,angular,redux,tailwind,materialui,sass,threejs&perline=14" /> </p>
+#
+<table align="center">
+    <tr>
+        <td align="center" width="90">
+            <img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/react-icon.svg" alt="icon" width="55"
+                height="55" />
+            <br>React
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=threejs" width="45" height="45" alt="Three.js" />
+            <br>Three.js
+        </td>
+        <td align="center" width="90">
+            <img
+                src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/redux-icon.svg"
+                alt="icon"
+                width="65"
+                height="65"
+            />
+            <br>Redux
+        </td>
+        <td align="center" width="90">
+            <img
+                src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/django-icon.svg"
+                alt="icon"
+                width="65"
+                height="65"
+            />
+            <br>Django
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=tailwind" width="45" height="45" alt="Tailwind" />
+            <br>Tailwind
+        </td>
+        <td align="center" width="90">
+            <img
+                src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/kubernetes-icon.svg"
+                alt="icon"
+                width="65"
+                height="65"
+            />
+            <br>Kubernetes
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=materialui" width="45" height="45" alt="MUI v5" />
+            <br>MaterialUI
+        </td>
+        <td align="center" width="90">
+            <img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/graphql-icon.svg" width="48"
+                height="48" alt="MySQL" />
+            <br>GraphQL
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=vue" width="45" height="45" alt="Vue" />
+            <br>Vue
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=nuxtjs" width="45" height="45" alt="Nuxt.js" />
+            <br>Nuxt.js
+        </td>
+    </tr>
+    <tr>
+        <td align="center" width="90">
+            <img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/aws-icon.svg" alt="icon" width="48"
+                height="48" />
+            <br>AWS
+        </td>
+        <td align="center" width="90">
+            <img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/ts-icon.svg" alt="icon" width="55"
+                height="55" />
+            <br>Typescript
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=go" width="48" height="48" alt="MongoDB" />
+            <br>Go
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=java" width="45" height="45" alt="Java" />
+            <br>Java
+        </td>
+        <td align="center" width="90">
+            <img
+                src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/sass-icon.svg"
+                alt="icon"
+                width="65"
+                height="65"
+            />
+            <br>Sass
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=mongodb" width="45" height="45" alt="MongoDB" />
+            <br>MongoDB
+        </td>
+        <td align="center" width="90">
+            <img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/mysql-icon.svg" alt="icon" width="55"
+                height="55" />
+            <br>MySQL
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=postgres" width="45" height="45"
+                alt="PostgreSQL" />
+            <br>PostgreSQL
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=php" width="45" height="45" alt="php" />
+            <br>PHP
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=sqlite" width="45" height="45" alt="SQLite" />
+            <br>SQLite
+        </td>
+    </tr>
+    <tr>
+        <td align="center" width="90">
+            <img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/python-icon.svg" alt="icon" width="55"
+                height="55" />
+            <br>Python
+        </td>
+        <td align="center" width="90">
+            <img src="https://s2.coinmarketcap.com/static/img/coins/64x64/5426.png" width="48"
+                height="48" style="border-radius: 15px;" alt="Solana" />
+            <br>Solana
+        </td>
+        <td align="center" width="90">
+            <img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/restapi-icon.svg" alt="icon" width="55"
+                height="55" />
+            <br>REST API
+        </td>
+        <td align="center" width="90">
+            <img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/js-icon.svg" alt="icon" width="55"
+                height="55" />
+            <br>Javascript
+        </td>
+        <td align="center" width="90">
+            <img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/docker-icon.svg" alt="icon" width="65"
+                height="65" />
+            <br>Docker
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=nextjs" width="45" height="45" alt="Next.js" />
+            <br>Next.js
+        </td>
+        <td align="center" width="90">
+            <img src="https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png" width="48"
+                height="48" alt="Ethereum" />
+            <br>Ethereum
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=solidity" width="45" height="45" alt="Solidity" />
+            <br>Solidity
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=rust" width="45" height="45" alt="Rust" />
+            <br>Rust
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=angular" width="45" height="45" alt="Angular" />
+            <br>Angular
+        </td>
+    </tr>
+</table>
+<br />
 
-Backend & Database
-
-<p align="left"> <img src="https://skillicons.dev/icons?i=nodejs,py,django,php,go,java,rust,graphql,mysql,postgres,mongodb,sqlite&perline=14" /> </p>
-
-DevOps, Tools & Web3
-
-<p align="left"> <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,github,vscode,postman,solidity&perline=14" /> <img src="https://s2.coinmarketcap.com/static/img/coins/64x64/5426.png" width="48" height="48" alt="Solana" /> <img src="https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png" width="48" height="48" alt="Ethereum" /> </p>
-🐍 Contribution Snake
-<p align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaidanlazy/zaidanlazy/output/github-contribution-grid-snake-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zaidanlazy/zaidanlazy/output/github-contribution-grid-snake.svg" /> <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/zaidanlazy/zaidanlazy/output/github-contribution-grid-snake.svg" /> </picture> </p> <p align="center"> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2c5364,50:203a43,100:0f2027&section=footer" /> </p>
+![github contribution grid snake
+animation](https://raw.githubusercontent.com/aiko-chan-ai/aiko-chan-ai/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)![github
+contribution grid snake
+animation](https://raw.githubusercontent.com/aiko-chan-ai/aiko-chan-ai/output/github-contribution-grid-snake.svg#gh-light-mode-only)
