@@ -1,175 +1,33 @@
+name: Generate Snake
 
-<p align="center">
-    <img width="98%"
-        src="https://capsule-render.vercel.app/api?type=blur&height=300&color=gradient&text=zaidanlazy&reversal=false&section=header&animation=twinkling" />
-</p>
+on:
+  schedule:
+    - cron: "0 */12 * * *"   # update otomatis tiap 12 jam
+  workflow_dispatch:          # bisa dijalankan manual dari tab Actions
+  push:
+    branches:
+      - main
 
-<br />
+permissions:
+  contents: write
 
-#
-<table align="center">
-    <tr>
-        <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="55"
-                height="55" />
-            <br>React
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=threejs" width="45" height="45" alt="Three.js" />
-            <br>Three.js
-        </td>
-        <td align="center" width="90">
-            <img
-                src="https://techstack-generator.vercel.app/redux-icon.svg"
-                alt="icon"
-                width="65"
-                height="65"
-            />
-            <br>Redux
-        </td>
-        <td align="center" width="90">
-            <img
-                src="https://techstack-generator.vercel.app/django-icon.svg"
-                alt="icon"
-                width="65"
-                height="65"
-            />
-            <br>Djagno
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=tailwind" width="45" height="45" alt="Tailwind" />
-            <br>Tailwind
-        </td>
-        <td align="center" width="90">
-            <img
-                src="https://techstack-generator.vercel.app/kubernetes-icon.svg"
-                alt="icon"
-                width="65"
-                height="65"
-            />
-            <br>Kubernetes
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=materialui" width="45" height="45" alt="MUI v5" />
-            <br>MaterialUI
-        </td>
-        <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/graphql-icon.svg" width="48"
-                height="48" alt="MySQL" />
-            <br>GraphQL
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=vue" width="45" height="45" alt="Vue" />
-            <br>Vue
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=nuxtjs" width="45" height="45" alt="Nuxt.js" />
-            <br>Nuxt.js
-        </td>
-    </tr>
-    <tr>
-        <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="48"
-                height="48" />
-            <br>AWS
-        </td>
-        <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="55"
-                height="55" />
-            <br>Typescript
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=go" width="48" height="48" alt="MongoDB" />
-            <br>Go
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=java" width="45" height="45" alt="Java" />
-            <br>Java
-        </td>
-        <td align="center" width="90">
-            <img
-                src="https://techstack-generator.vercel.app/sass-icon.svg"
-                alt="icon"
-                width="65"
-                height="65"
-            />
-            <br>Sass
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=mongodb" width="45" height="45" alt="MongoDB" />
-            <br>MongoDB
-        </td>
-        <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="55"
-                height="55" />
-            <br>MySQL
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=postgres" width="45" height="45"
-                alt="PostgreSQL" />
-            <br>PostgreSQL
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=php" width="45" height="45" alt="php" />
-            <br>PHP
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=sqlite" width="45" height="45" alt="SQLite" />
-            <br>SQLite
-        </td>
-    </tr>
-    <tr>
-        <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="55"
-                height="55" />
-            <br>Python
-        </td>
-        <td align="center" width="90">
-            <img src="https://s2.coinmarketcap.com/static/img/coins/64x64/5426.png" width="48"
-                height="48" style="border-radius: 15px;" alt="Solana" />
-            <br>Solana
-        </td>
-        <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="icon" width="55"
-                height="55" />
-            <br>REST API
-        </td>
-        <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="55"
-                height="55" />
-            <br>Javascript
-        </td>
-        <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="65"
-                height="65" />
-            <br>Docker
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=nextjs" width="45" height="45" alt="Next.js" />
-            <br>Next.js
-        </td>
-        <td align="center" width="90">
-            <img src="https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png" width="48"
-                height="48" alt="Ethereum" />
-            <br>Ethereum
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=solidity" width="45" height="45" alt="Solidity" />
-            <br>Solidity
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=rust" width="45" height="45" alt="Rust" />
-            <br>Rust
-        </td>
-        <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=angular" width="45" height="45" alt="Angular" />
-            <br>Angular
-        </td>
-    </tr>
-</table>
-<br />
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate snake SVG
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-![github contribution grid snake
-animation](https://raw.githubusercontent.com/aiko-chan-ai/aiko-chan-ai/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)![github
-contribution grid snake
-animation](https://raw.githubusercontent.com/aiko-chan-ai/aiko-chan-ai/output/github-contribution-grid-snake.svg#gh-light-mode-only)
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
